@@ -1,6 +1,6 @@
 # Vessel Intel: maritime awareness for the Danish straits and western Baltic
 
-**Live demo:** `https://<your-username>.github.io/vessel-intel/` · add `#live` to the address for real-time ship positions
+**Live demo:** [elliotbmtx.github.io/vessel-intel](https://elliotbmtx.github.io/vessel-intel/) · [live mode](https://elliotbmtx.github.io/vessel-intel/#live) (real-time ship positions)
 
 Vessel Intel is a browser-based tool that turns raw ship-transponder (AIS) broadcasts into answers an analyst can act on: where a ship is going, how likely that is to be right, whether a tanker looks like the sanctioned "shadow fleet", how much oil is leaving the Baltic, which warships are sailing together, and what an unidentified radar contact most probably is. Every probability shown is produced by a fitted model and then **tested on data the model never saw**, and every panel can open the exact formula and numbers behind the figure.
 
