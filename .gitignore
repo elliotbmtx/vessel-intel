@@ -1,0 +1,11 @@
+# Full local estimates include per-ship resemblance scores for unlisted tankers; only data/public.json is published
+data/current.json
+# Single processed day kept for reference; raw and processed AIS live outside the repository (VESSEL_DATA)
+data/20*.json
+*.csv
+*.zip
+node_modules/
+.claude/
+.DS_Store
+Thumbs.db
+desktop.ini
